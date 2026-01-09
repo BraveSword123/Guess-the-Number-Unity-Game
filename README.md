@@ -12,6 +12,13 @@ I wanted a small but complete Unity project that demonstrates:
 
 ---
 
+## Photos 
+<img width="3000" height="2000" alt="image" src="https://github.com/user-attachments/assets/8943beb2-d50d-4f68-951a-93344e1e9628" />
+<img width="3000" height="1902" alt="image" src="https://github.com/user-attachments/assets/3525c9c2-e041-41a5-87df-1bd58196b30a" />
+<img width="3000" height="1906" alt="image" src="https://github.com/user-attachments/assets/e1ba2e47-240a-4a73-a703-fe7e825949b4" />
+
+---
+
 ## Gameplay
 1. Enter a number between **1 and 1000**
 2. Press **Enter/Submit**
